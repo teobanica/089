@@ -1,0 +1,163 @@
+Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, single-thread BLAS.
+Numerical searches report sums of squared errors. A positive residual from
+a finite set of starts does not establish nonexistence. Roundoff varies.
+
+=== spheres.py
+Prop 3.3 constructions: all 127 admissible (N,K) for 2<=K<=7 verified
+kappa formula agrees with Prop 3.3 for 3<=N<200
+Lemma 3.2: even N block point of size N balanced on V_2 (N=4,6,8)
+Lemma 3.2: sum of D(z) over the columns of a unitary is 1_N (stationary size 2N)
+Thm 3.4: K=2, N=2=K^2/2 point balanced on V_3 verified
+Thm 3.4: K=4, N=8=K^2/2 point balanced on V_3 verified
+Thm 3.4: K=6, N=18=K^2/2 point balanced on V_3 verified
+
+=== slices.py
+JW dimensions and recursion p_j = 1 - c_j C_j C_j^* verified (d=2,3,4, j=2..5)
+d=3 r=1 n=2: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0833, min sampled ||rho-p2/dim||_1=1.750 >= 1/(6d)=0.056
+d=3 r=1 n=3: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0625, min sampled ||rho-p2/dim||_1=1.250 >= 1/(6d)=0.056
+d=3 r=1 n=4: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0643, min sampled ||rho-p2/dim||_1=1.357 >= 1/(6d)=0.056
+d=3 r=1 n=5: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0630, min sampled ||rho-p2/dim||_1=1.308 >= 1/(6d)=0.056
+d=3 r=2 n=2: dim p_n(W^n)=  4, min eig(B-A/2)=+0.0000, min sampled ||rho-p2/dim||_1=1.750 >= 1/(6d)=0.056
+d=3 r=2 n=3: dim p_n(W^n)=  8, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=1.250 >= 1/(6d)=0.056
+d=3 r=2 n=4: dim p_n(W^n)= 16, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=0.819 >= 1/(6d)=0.056
+d=3 r=2 n=5: dim p_n(W^n)= 32, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=0.669 >= 1/(6d)=0.056
+d=4 r=1 n=2: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0417, min sampled ||rho-p2/dim||_1=1.867 >= 1/(6d)=0.042
+d=4 r=1 n=3: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0333, min sampled ||rho-p2/dim||_1=1.467 >= 1/(6d)=0.042
+d=4 r=1 n=4: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0344, min sampled ||rho-p2/dim||_1=1.543 >= 1/(6d)=0.042
+d=4 r=1 n=5: dim p_n(W^n)=  1, min eig(B-A/2)=+0.0341, min sampled ||rho-p2/dim||_1=1.521 >= 1/(6d)=0.042
+d=4 r=2 n=2: dim p_n(W^n)=  4, min eig(B-A/2)=+0.0000, min sampled ||rho-p2/dim||_1=1.867 >= 1/(6d)=0.042
+d=4 r=2 n=3: dim p_n(W^n)=  8, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=1.467 >= 1/(6d)=0.042
+d=4 r=2 n=4: dim p_n(W^n)= 16, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=1.160 >= 1/(6d)=0.042
+d=4 r=2 n=5: dim p_n(W^n)= 32, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=1.107 >= 1/(6d)=0.042
+d=4 r=3 n=2: dim p_n(W^n)=  9, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=1.867 >= 1/(6d)=0.042
+d=4 r=3 n=3: dim p_n(W^n)= 27, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=1.467 >= 1/(6d)=0.042
+d=4 r=3 n=4: dim p_n(W^n)= 81, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=0.912 >= 1/(6d)=0.042
+d=4 r=3 n=5: dim p_n(W^n)=243, min eig(B-A/2)=-0.0000, min sampled ||rho-p2/dim||_1=0.655 >= 1/(6d)=0.042
+d=2: B = ab/[n(n-1)] > 1/4 verified for n=2..6
+Prop 5.5 d=3 r=1: span claim OK; scalars on (Cv,H2W,WxV,VxW,H2V): {'p2': [1.0, None, 1.0, 1.0, 1.0], 'vv*': [0.6667, None, 0.0, 0.0, 0.0], 'RxR': [0.6667, None, 0.0, 0.0, 0.0], 'Rx1': [0.6667, None, 1.0, 0.0, 0.0]}
+Prop 5.5 d=3 r=2: span claim OK; scalars on (Cv,H2W,WxV,VxW,H2V): {'p2': [1.0, 1.0, 1.0, 1.0, None], 'vv*': [0.6667, 0.0, 0.0, 0.0, None], 'RxR': [0.3333, 1.0, 0.0, 0.0, None], 'Rx1': [0.3333, 1.0, 1.0, 0.0, None]}
+Prop 5.5 d=4 r=1: span claim OK; scalars on (Cv,H2W,WxV,VxW,H2V): {'p2': [1.0, None, 1.0, 1.0, 1.0], 'vv*': [0.75, None, 0.0, 0.0, 0.0], 'RxR': [0.75, None, 0.0, 0.0, 0.0], 'Rx1': [0.75, None, 1.0, 0.0, 0.0]}
+Prop 5.5 d=4 r=2: span claim OK; scalars on (Cv,H2W,WxV,VxW,H2V): {'p2': [1.0, 1.0, 1.0, 1.0, 1.0], 'vv*': [1.0, 0.0, 0.0, 0.0, 0.0], 'RxR': [0.5, 1.0, 0.0, 0.0, 0.0], 'Rx1': [0.5, 1.0, 1.0, 0.0, 0.0]}
+Prop 5.5 d=4 r=3: span claim OK; scalars on (Cv,H2W,WxV,VxW,H2V): {'p2': [1.0, 1.0, 1.0, 1.0, None], 'vv*': [0.75, 0.0, 0.0, 0.0, None], 'RxR': [0.25, 1.0, 0.0, 0.0, None], 'Rx1': [0.25, 1.0, 1.0, 0.0, None]}
+Prop 5.5 d=5 r=2: span claim OK; scalars on (Cv,H2W,WxV,VxW,H2V): {'p2': [1.0, 1.0, 1.0, 1.0, 1.0], 'vv*': [1.2, 0.0, 0.0, 0.0, 0.0], 'RxR': [0.6, 1.0, 0.0, 0.0, 0.0], 'Rx1': [0.6, 1.0, 1.0, 0.0, 0.0]}
+half rank exchange: length 2 column sent to its negative, length 4 column fixed (r=1,2)
+
+=== grassmann.py
+Thm 7.2 / Cor 7.3 / size 2 rule: verified for N<60, all r, K<3N
+LME search N=7 r=2 K=3: criterion +42, min residual 6.43e-17
+LME search N=6 r=2 K=2: criterion +0, min residual 6.96e-18
+LME search N=7 r=2 K=2: criterion -8, min residual 1.88e-03
+LME search N=5 r=1 K=2: criterion -8, min residual 5.00e-02
+LME search N=5 r=1 K=3: criterion +12, min residual 4.14e-17
+Prop 7.4: N=6 r=2: balanced projection of size K=2 verified
+Prop 7.4: N=8 r=2: balanced projection of size K=2 verified
+Prop 7.4: N=12 r=3: balanced projection of size K=2 verified
+Prop 7.4: N=10 r=5: balanced projection of size K=2 verified
+Prop 7.4: N=9 r=1: balanced projection of size K=3 verified
+Prop 7.4: N=12 r=9: balanced projection of size K=2 verified
+Thm 7.7: N=2 K=2: lift balanced up to order 3; the only H is 0 (lower bound 2K)
+Thm 7.7: N=3 K=2: lift balanced up to order 3; the only H is 0 (lower bound 2K)
+Thm 7.7: N=4 K=2: lift balanced up to order 3; the only H is 0 (lower bound 2K)
+Thm 7.7: N=7 K=3: lift balanced up to order 3; the only H is 0 (lower bound 2K)
+Thm 7.7: N=9 K=3: lift balanced up to order 3; the only H is 0 (lower bound 2K)
+
+=== permutations.py
+Lemma 8.3 verified for N=4,5,6, m=1,2,3
+Lemma 8.4 N=5 classes=[(0, 1), (2, 3, 4)] n=2: min ratio 1.0000 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2, 3, 4)] n=3: min ratio 0.8000 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2, 3, 4)] n=4: min ratio 0.7500 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2,), (3,), (4,)] n=2: min ratio 1.0000 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2,), (3,), (4,)] n=3: min ratio 0.8000 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2,), (3,), (4,)] n=4: min ratio 0.7500 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2, 3), (4,)] n=2: min ratio 1.0000 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2, 3), (4,)] n=3: min ratio 0.8000 >= 0.3333
+Lemma 8.4 N=5 classes=[(0, 1), (2, 3), (4,)] n=4: min ratio 0.7500 >= 0.3333
+Lemma 8.4 N=6 classes=[(0, 1), (2, 3), (4, 5)] n=2: min ratio 1.0000 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1), (2, 3), (4, 5)] n=3: min ratio 0.8333 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1), (2, 3), (4, 5)] n=4: min ratio 0.8000 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1, 2), (3, 4, 5)] n=2: min ratio 1.0000 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1, 2), (3, 4, 5)] n=3: min ratio 0.9444 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1, 2), (3, 4, 5)] n=4: min ratio 0.9407 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1), (2,), (3,), (4,), (5,)] n=2: min ratio 1.0000 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1), (2,), (3,), (4,), (5,)] n=3: min ratio 0.8333 >= 0.5000
+Lemma 8.4 N=6 classes=[(0, 1), (2,), (3,), (4,), (5,)] n=4: min ratio 0.8000 >= 0.5000
+Lemma 8.2 (Pauli model) classes=[(0, 1), (2,), (3,)] n=2: max discrepancy 1.4e-17
+Lemma 8.2 (Pauli model) classes=[(0, 1), (2,), (3,)] n=3: max discrepancy 2.8e-17
+Lemma 8.2 (Pauli model) classes=[(0, 1), (2, 3)] n=2: max discrepancy 2.8e-17
+Lemma 8.2 (Pauli model) classes=[(0, 1), (2, 3)] n=3: max discrepancy 2.8e-17
+Thm 9.2 pattern (2, 2): diagonal point of size d=2 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (2, 1, 1): diagonal point of size d=4 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (3, 1): diagonal point of size d=4 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (4, 2): diagonal point of size d=3 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (2, 2, 2): diagonal point of size d=3 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (3, 2, 1): diagonal point of size d=6 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (4, 1, 1): diagonal point of size d=6 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (2, 2, 4): diagonal point of size d=4 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (3, 3): diagonal point of size d=2 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (6, 2): diagonal point of size d=4 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (2, 1, 1, 1, 1): diagonal point of size d=6 balanced, generates S_N together with within-class permutations
+Thm 9.2 pattern (4, 4): diagonal point of size d=2 balanced, generates S_N together with within-class permutations
+9.5: N=4: 6 = 2(N-1) hyperplanes balanced up to order 2
+9.5: N=8: 14 = 2(N-1) hyperplanes balanced up to order 2
+9.5: N=16: 30 = 2(N-1) hyperplanes balanced up to order 2
+9.5: N=12 (Paley Hadamard): 22 = 2(N-1) sets balanced up to order 2
+Thm 10.2: dim of algebra generated by first 2 columns (Pauli, random g): 16
+  plane restriction (eigenvalue 1j): rank one projections generate algebra of dim 4
+  plane restriction (eigenvalue (-0-1j)): rank one projections generate algebra of dim 4
+  SIC check: squared overlaps of the 4 lines = [[1.0, 0.3333, 0.3333, 0.3333], [0.3333, 1.0, 0.3333, 0.3333], [0.3333, 0.3333, 1.0, 0.3333], [0.3333, 0.3333, 0.3333, 1.0]]
+
+=== twisted.py
+N=2 s=2: c_i d_j algebra dim 8, center dim 2 (d=2); orbit coordinates generate the same at random g
+N=3 s=2: c_i d_j algebra dim 16, center dim 1 (d=4); orbit coordinates generate the same at random g
+N=3 s=3: c_i d_j algebra dim 32, center dim 2 (d=4); orbit coordinates generate the same at random g
+N=4 s=3: c_i d_j algebra dim 64, center dim 1 (d=8); orbit coordinates generate the same at random g
+N=4 s=4: c_i d_j algebra dim 128, center dim 2 (d=8); orbit coordinates generate the same at random g
+flat real vector: coordinates commute and square to 1/N (ordinary cube)
+Prop 11.2: N=4, xi=[0.775 0.516 0.258 0.258]: irreducible dims along the mixing [1, 2, 4, 8]
+Prop 11.2: N=4, xi=[0.802 0.535 0.267 0.   ]: irreducible dims along the mixing [1, 2, 4, 8]
+Prop 11.2: N=5, xi=[0.718 0.539 0.359 0.18  0.18 ]: irreducible dims along the mixing [1, 2, 4, 8, 16]
+Prop 11.2: N=3, xi=[0.894 0.447 0.   ]: irreducible dims along the mixing [1, 2, 4]
+Thm 12.2: plane rotation evaluation splits into size 2 blocks; plane products traceless, diagonal symmetries = +-1 on each block
+
+=== cubic.py
+K=3 N=2: min residual 2.17e-01
+K=3 N=3: min residual 7.90e-02
+K=3 N=4: min residual 5.99e-02
+K=5 N=2: min residual 3.47e-31
+K=5 N=3: min residual 1.13e-30
+K=5 N=4: min residual 1.93e-30
+K=5 N=5: min residual 1.93e-29
+K=5 N=6: min residual 1.15e-29
+K=5 N=7: min residual 1.28e-29
+K=5 N=8: min residual 1.91e-29
+K=5 N=9: min residual 1.06e-03
+K=5 N=10: min residual 2.91e-30
+K=5 N=11: min residual 8.12e-03
+K=5 N=12: min residual 1.40e-02
+K=5 N=9, 300 more starts: min residual 1.06e-03
+
+=== odd.py
+C_5: all 8 sizes N=2,...,8 and 10 passed
+C_7: all 12 sizes N=2,...,12 and 14 passed
+C_9: all 16 sizes N=2,...,16 and 18 passed
+C_11: all 20 sizes N=2,...,20 and 22 passed
+C_13: all 24 sizes N=2,...,24 and 26 passed
+C_15: all 28 sizes N=2,...,28 and 30 passed
+
+=== designs.py
+N=4, K=6: first and second moments exact, third moments match: True
+N=8, K=14: first and second moments exact, third moments match: True
+N=16, K=30: first and second moments exact, third moments match: True
+N=32, K=62: first and second moments exact, third moments match: True
+N=12, K=22: first and second moments exact, third moments match: True
+N=6, K=10: first and second moments exact, third moments match: False
+N=6, K=20: first and second moments exact, third moments match: True
+N=12, K=22: first and second moments exact, third moments match: False
+N=12 cyclic example: maximum orthogonal selection = 5 of 22 rows
+
+=== qubit.py
+Size two, N=2..40: 178 projections and both partial traces verified.
+
+=== pauli.py
+Pauli point: 364 words through order 5, max discrepancy 1.11e-16.
+Order 6 witness a^2 b^2 c^2: 0 instead of 1/105.
