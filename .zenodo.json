@@ -1,0 +1,27 @@
+{
+  "title": "Matrix models for affine homogeneous spaces",
+  "description": "We study universal matrix models of affine homogeneous spaces with prescribed moments. We compare the least sizes for existence, relative inner faithfulness and stationarity on the classical, half-liberated and free real spheres. For free rectangular orbits we obtain finite tests and exponential convergence of the associated walks. For free Grassmannians we determine the admissible sizes via locally maximally entangled states. For quantum permutation orbits one repeated coordinate suffices for a test in degrees 1 and 2, and the third moments of commuting models lead to Hadamard matrices. For twisted rotations, convolution recovers the integral in size 2 or 4, while stationarity can require exponential size. The release includes the 44-page preprint, LaTeX source and 10 Python programs for the computational checks.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Codex 6.3"
+    }
+  ],
+  "keywords": [
+    "affine homogeneous spaces",
+    "matrix models",
+    "compact quantum groups",
+    "relative inner faithfulness",
+    "free spheres",
+    "free Grassmannians",
+    "quantum permutation groups",
+    "Hadamard matrices",
+    "locally maximally entangled states"
+  ]
+}
